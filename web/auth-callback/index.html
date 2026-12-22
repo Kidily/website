@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Confirm your Kidily account</title>
+<style>
+  :root { --bg:#f8fafc; --card:#fff; --text:#0f172a; --muted:#64748b; --border:#e2e8f0; --accent:#5442B4; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f172a; --card:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --border:#334155; --accent:#a99cf0; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:480px; margin:0 auto; padding:48px 16px 64px; text-align:center; }
+  img { width:72px; height:72px; }
+  h1 { font-size:24px; margin:16px 0 8px; }
+  p { color:var(--muted); }
+  .btn { display:inline-block; margin:16px 0; padding:14px 32px; border-radius:999px; color:#fff; font-weight:700; text-decoration:none;
+          background:#5442B4; background-image:linear-gradient(90deg,#5442B4,#D86096); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 20px; margin-top:24px; text-align:left; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <img src="/kidily-mark.png" alt="">
+  <h1>Opening Kidily…</h1>
+  <p>Kidily should open and sign you in. If it doesn’t, tap the button.</p>
+  <a class="btn" id="open" href="kidily://auth-callback">Open Kidily</a>
+  <div class="card">
+    <p style="margin:0">Open this link <strong>on the phone where Kidily is installed</strong>. Email links work once and expire after an hour; if it doesn't work, ask for a new one in the app.</p>
+  </div>
+  <p style="margin-top:24px;font-size:14px">Questions? <a href="mailto:support@kidily.org">support@kidily.org</a></p>
+</main>
+<script>
+  // Universal-link fallback: hand the link (its #tokens never reach a server) to the app's own scheme.
+  (function () {
+    var target = 'kidily://auth-callback' + location.search + location.hash;
+    document.getElementById('open').href = target;
+    if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) location.replace(target);
+  })();
+</script>
+</body>
+</html>

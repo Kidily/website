@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6X4URJ843T.com.kidily.app"],
+        "components": [
+          { "/": "/reset-password", "comment": "Password reset email link" },
+          { "/": "/reset-password/*" },
+          { "/": "/auth-callback", "comment": "Sign-up confirmation and sign-in email links" },
+          { "/": "/auth-callback/*" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kidily — family places, with safety info</title>
+<meta name="description" content="Find parks, playgrounds and family outings nearby, with public safety information. For parents in the Washington, DC area.">
+<link rel="icon" href="/kidily-mark.png">
+<style>
+  :root { --bg:#f8fafc; --card:#fff; --text:#0f172a; --muted:#64748b; --border:#e2e8f0; --accent:#2563eb; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f172a; --card:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --border:#334155; --accent:#60a5fa; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:28px; margin:0 0 8px; }
+  h2 { font-size:19px; margin:32px 0 8px; }
+  p, li { color:var(--text); }
+  .lead { color:var(--muted); margin-top:0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 20px; }
+  a { color:var(--accent); }
+  ol, ul { padding-left:22px; }
+  footer { margin-top:40px; color:var(--muted); font-size:14px; }
+  .hero { text-align:center; padding:24px 0 24px; }
+  .hero img { width:220px; height:auto; }
+  .tag { color:var(--muted); font-size:18px; margin:8px 0 28px; }
+  .grid { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); }
+  .grid .card h3 { margin:0 0 6px; font-size:16px; }
+  .grid .card p { margin:0; color:var(--muted); font-size:15px; }
+  .soon { display:inline-block; margin-top:24px; padding:10px 18px; border-radius:999px; background:#5442B4; color:#fff; font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="/kidily-logo.png" alt="Kidily">
+  </div>
+  <p>Kidily helps parents find parks, playgrounds, libraries, museums and other family spots nearby, with the details that matter: changing tables, stroller access, shade, hours and age fit.</p>
+  <p>It also reads public records (crash data, police reports, county meetings and local news) and flags the few places with a pattern worth knowing about, so you can decide before you go.</p>
+  <div class="grid">
+    <div class="card"><h3>No sign-up needed</h3><p>Start browsing right away. An account is optional.</p></div>
+    <div class="card"><h3>Public safety info</h3><p>Evidence from public records, shown plainly.</p></div>
+    <div class="card"><h3>From parents</h3><p>Check-ins, ratings and reviewed reports.</p></div>
+  </div>
+  <p style="text-align:center"><a class="soon" href="mailto:support@kidily.org?subject=Kidily%20beta">Coming soon to iPhone and Android — join the beta</a></p>
+
+  <h2>Support</h2>
+  <p>Questions, problems or feedback: <a href="mailto:support@kidily.org">support@kidily.org</a>. To delete your data, open the app → Settings → Delete my data, or see <a href="/delete-account/">Delete your data</a>.</p>
+
+  <footer>Kidily · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a> · <a href="/delete-account/">Delete your data</a></footer>
+</main>
+</body>
+</html>
